@@ -15,3 +15,11 @@ ILLEGAL.EXE
 ```
 
 The executable is a standalone DOS demo and does not execute or modify any game project.
+
+## Build
+
+The executable can be reproduced with Python 3:
+
+```bash
+python3 build.py
+```
