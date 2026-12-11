@@ -1,2 +1,17 @@
-# dosbox-illegal-command-demo
-Minimal DOS MZ executable demo that prints an illegal-command response
+# DOSBox SVN-Daum Illegal Command Demo
+
+A minimal 16-bit DOS MZ executable that prints:
+
+```text
+Illegal command: GAMEX.EXE.
+```
+
+## Run
+
+Mount the repository directory in DOSBox SVN-Daum, then run:
+
+```dos
+ILLEGAL.EXE
+```
+
+The executable is a standalone DOS demo and does not execute or modify any game project.
